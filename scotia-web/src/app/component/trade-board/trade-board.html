@@ -1,0 +1,55 @@
+<div>
+    <h1>Hello, Scotia</h1>
+
+    <label for="connect">WebSocket connection:</label>
+
+    <button (click)="connect()" [disabled]="connected">Connect</button>
+    <button (click)="disconnect()" [disabled]="!connected">Disconnect</button>
+
+    <p>Paste here your fix message as an inline text, and press the button to process it</p>
+    <br>
+    <form (ngSubmit)="send()">
+        <input [(ngModel)]="fix" name="fix" required placeholder="Enter your fix message" />
+    <br>
+    <!-- [disabled]="!connected" -->
+        <button type="submit" [disabled]="!connected">Send</button>
+    </form>
+    <br>
+    <br>
+    <div *ngIf="connected">
+        <h3>Messages:</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Trade ID</th>
+                    <th>Account</th>
+                    <th>SecurityId</th>
+                    <th>IdSource</th>
+                    <th>isin</th>
+                    <th>sedol</th>
+                    <th>cusip</th>
+                    <th>ric</th>
+                    <th>Ticker</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Last Updated</th>
+                </tr>
+            </thead>
+                <tr *ngFor="let msg of messages">
+                    <td>{{ msg.tradeId }}</td>
+                    <td>{{ msg.account }}</td>
+                    <td>{{ msg.securityId }}</td>
+                    <td>{{ msg.idSource }}</td>
+                    <td>{{ msg.isin }}</td>
+                    <td>{{ msg.sedol }}</td>
+                    <td>{{ msg.cusip }}</td>
+                    <td>{{ msg.ric }}</td>
+                    <td>{{ msg.ticker }}</td>
+                    <td>{{ msg.qty }}</td>
+                    <td>{{ msg.price }}</td>
+                    <td>{{ msg.lastUpdated }}</td>
+                </tr>
+        </table>
+    </div>
+  
+</div>

@@ -1,0 +1,13 @@
+.DS_Store
+TradeMessageDispatcher/.DS_Store
+TradeMessageDispatcher/.gitattributes
+TradeMessageDispatcher/src/.DS_Store
+TradeMessageDispatcher/src/main/.DS_Store
+TradeMessageDispatcher/src/main/java/.DS_Store
+TradeMessageDispatcher/src/main/java/com/.DS_Store
+TradeMessageDispatcher/src/main/java/com/scotia/.DS_Store
+*/.vscode/*
+scotia-web/.vscode/extensions.json
+scotia-web/.vscode/launch.json
+scotia-web/.vscode/tasks.json
+scotia-web/.editorconfig
